@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+
+# Test run output
+results.json
+screenshots/
+.playwright-mcp/
+
+# Editor
+.vscode/
